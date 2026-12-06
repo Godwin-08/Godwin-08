@@ -1,4 +1,15 @@
 # Bonjour, moi c’est Godwin 👋
+<details>
+<summary>🇬🇧 English summary</summary>
+
+Hi, I'm **Godwin Elie NOUGBOLO**, a Computer Science & Data Engineering student at **ENSA Khouribga (Morocco)**, looking for a **Data Analytics / BI / Data Engineering internship starting July 2027**.
+
+- **Core stack:** SQL (PostgreSQL, MySQL, 3NF modeling), Python (Pandas, NumPy, SciPy), Flask, SQLAlchemy, Matplotlib/Seaborn.
+- **Certifications:** DataCamp *Data Analyst Associate* (Nov 2026), *Associate Data Analyst in SQL* (39h track), *Data Manipulation & Joining Data with pandas*.
+- **Featured work:** [GTM (Training & BI App)](https://github.com/Godwin-08/GTM) · [Olist E-Commerce Pipeline](https://github.com/Godwin-08/Projet-Traitement-des-donn-es-) · [Correspondence Analysis (AFC)](https://github.com/Godwin-08/AFC-Analyse-Factorielle-Correspondances)
+- **Portfolio (EN):** [godwin-elie-portfolio.vercel.app/en](https://godwin-elie-portfolio.vercel.app/en)
+
+</details>
 
 Je suis étudiant ingénieur en **Informatique et Ingénierie des Données** à l’ENSA Khouribga, au Maroc.
 
