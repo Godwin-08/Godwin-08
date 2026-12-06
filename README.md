@@ -13,15 +13,15 @@ Hi, I'm **Godwin Elie NOUGBOLO**, a Computer Science & Data Engineering student 
 
 Je suis étudiant ingénieur en **Informatique et Ingénierie des Données** à l’ENSA Khouribga, au Maroc.
 
-Mon axe principal est la **Data Analytics**. Je m’intéresse aussi à la **Business Intelligence** et au **Data Engineering**, notamment aux applications qui relient les données aux besoins métier.
+Mon parcours s’articule autour de la **Data Analytics**, de la **Business Intelligence** et du **Data Engineering**, avec un accent sur les projets qui relient directement la donnée aux décisions métier.
 
-## Mes domaines d’intérêt
+## Axes techniques
 
-- **Data Analytics** — explorer, préparer et analyser des données.
-- **Business Intelligence** — créer des indicateurs et des tableaux de bord pour suivre une activité et faciliter la prise de décision.
-- **Data Engineering** — comprendre comment collecter, transformer et organiser les données.
+- **Data Analytics** — explorer, nettoyer et modéliser des jeux de données multi-sources pour en extraire des indicateurs fiables.
+- **Business Intelligence** — concevoir des KPIs et des tableaux de bord opérationnels pour piloter l’activité et appuyer la décision.
+- **Data Engineering** — structurer des bases relationnelles (3NF), préparer des pipelines de transformation et garantir l’intégrité des données.
 
-Ces domaines sont complémentaires, mais ne représentent pas tous le même niveau d’expérience. Les projets présentés ci-dessous montrent les outils que j’ai utilisés.
+
 
 ## Technologies utilisées dans mes projets
 
@@ -33,7 +33,7 @@ Ces domaines sont complémentaires, mais ne représentent pas tous le même nive
 | Applications orientées données | Flask, SQLAlchemy |
 | Environnement et tests | Jupyter Notebook, pytest |
 
-Cette liste correspond aux technologies présentées dans mes projets et dépôts. Elle ne signifie pas que je les maîtrise toutes au même niveau.
+
 
 ## Projets sélectionnés
 
