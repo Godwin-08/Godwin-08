@@ -17,7 +17,7 @@ Ces domaines sont complémentaires, mais ne représentent pas tous le même nive
 | Domaine | Technologies et outils |
 |---|---|
 | Analyse et traitement des données | Python, Pandas, NumPy, SciPy |
-| Bases de données | SQL, MySQL |
+| Bases de données | SQL, PostgreSQL, MySQL (modélisation 3NF) |
 | Visualisation | Matplotlib, Seaborn, Chart.js |
 | Applications orientées données | Flask, SQLAlchemy |
 | Environnement et tests | Jupyter Notebook, pytest |
@@ -49,6 +49,13 @@ Projet académique réalisé en binôme. L’analyse étudie les liens entre dom
 ![Biplot de l’analyse factorielle des correspondances](https://raw.githubusercontent.com/Godwin-08/portfolio/main/public/images/projects/afc-biplot.png)
 
 [Voir le dépôt GitHub](https://github.com/Godwin-08/AFC-Analyse-Factorielle-Correspondances) · [Voir l’étude de cas](https://godwin-elie-portfolio.vercel.app/projets/afc)
+
+## Certifications
+
+- **DataCamp Data Analyst Associate** (nov. 2026) — épreuve pratique SQL sous PostgreSQL (audit d’intégrité, nettoyage par CTEs et imputations)
+- **Associate Data Analyst in SQL** (Track 39 h) & spécialisations **Python / pandas** (`Data Manipulation with pandas`, `Joining Data with pandas`, `Intermediate Python`)
+
+[Voir toutes les attestations vérifiées](https://godwin-elie-portfolio.vercel.app/fr/certifications)
 
 ## Liens
 
